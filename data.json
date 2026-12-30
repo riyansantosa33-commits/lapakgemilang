@@ -1,0 +1,41 @@
+[
+  {
+    "id": "kopi-senja",
+    "nama": "Kopi Senja Nusantara",
+    "kategori": "F&B",
+    "kota": "Bandung",
+    "skema": ["Reseller", "Dropshipper"],
+    "margin": "20% - 30%",
+    "moq": "Tanpa MOQ (bisa satuan)",
+    "deskripsi": "Kopi bubuk & drip bag artisan dengan kemasan siap jual. Cocok untuk jualan online maupun titip warung/kafe.",
+    "fasilitas": "Katalog foto HD, video konten, grup bimbingan WA",
+    "foto": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=600&q=80",
+    "wa": "6281234567890"
+  },
+  {
+    "id": "nara-hijab",
+    "nama": "Nara Hijab Daily",
+    "kategori": "Fashion",
+    "kota": "Surabaya",
+    "skema": ["Dropshipper"],
+    "margin": "Rp15.000 - Rp25.000/pcs",
+    "moq": "Tanpa modal & tanpa stok",
+    "deskripsi": "Hijab voal & pashmina bahan premium harga ramah pelajar. Stok warna selalu ready di gudang.",
+    "fasilitas": "Resi otomatis marketplace, foto model asli, tanpa watermark",
+    "foto": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=600&q=80",
+    "wa": "6281234567891"
+  },
+  {
+    "id": "glowfit-skin",
+    "nama": "GlowFit Skincare",
+    "kategori": "Skincare",
+    "kota": "Jakarta",
+    "skema": ["Reseller"],
+    "margin": "25% - 40%",
+    "moq": "Minimal 6 pcs (campur varian)",
+    "deskripsi": "Rangkaian skincare BPOM untuk remaja dan dewasa muda. Repeat order tinggi.",
+    "fasilitas": "Full marketing kit, materi copywriting, reward bulanan",
+    "foto": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=600&q=80",
+    "wa": "6281234567892"
+  }
+]
